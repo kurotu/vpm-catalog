@@ -15,6 +15,7 @@ https://kurone-kito.github.io/vpm-project-template/index.json # unmodified VRCha
 https://kurone-kito.github.io/vrc-ui/index.json
 https://kurotu.github.io/vpm-repos/index.json # duplicate of https://kurotu.github.io/vpm-repos/vpm.json
 https://Limitex.github.io/vpm/index.json # duplicate of https://vpm.limitex.dev/index.json
+https://LunarstarFurry.github.io/Unity-MCP-VPM/index.json # fork repackaging com.coplaydev.unity-mcp, covered by https://raw.githubusercontent.com/haroon911/unity-mcp-vpm/main/index.json
 https://magmamcnet.github.io/VPM/index.json # github user not found
 https://meronmks.github.io/vpm-repos/vpm.json
 https://mintlily.github.io/vrchat-vpm-listing/index.json # duplicate of https://mintlily.lgbt/projects/vrchat-vpm-listing/index.json
@@ -49,6 +50,7 @@ https://T2PeNBiX99wcoxKv3A4g.github.io/VPM.Localization/index.json # covered by 
 https://t2penbix99wcoxkv3a4g.github.io/VPM.ModularAvatarExtensions/index.json # covered by https://t2penbix99wcoxkv3a4g.github.io/VPM/index.json
 https://t2penbix99wcoxkv3a4g.github.io/VPM.SimpleNightVision/index.json # covered by https://t2penbix99wcoxkv3a4g.github.io/VPM/index.json
 https://T2PeNBiX99wcoxKv3A4g.github.io/VPM.Utils/index.json # covered by https://t2penbix99wcoxkv3a4g.github.io/VPM/index.json
+https://T2PeNBiX99wcoxKv3A4g.github.io/VPM.VRCAvatarDescriptorForceMultiEditing/index.json # covered by https://t2penbix99wcoxkv3a4g.github.io/VPM/index.json
 https://t2penbix99wcoxkv3a4g.github.io/VPM.WorldFluid/index.json # covered by https://t2penbix99wcoxkv3a4g.github.io/VPM/index.json
 https://T2PeNBiX99wcoxKv3A4g.github.io/VPM.YKYToolKit/index.json # covered by https://t2penbix99wcoxkv3a4g.github.io/VPM/index.json
 https://Tatamo.github.io/vpm-listing/index.json # duplicate of https://vpm.udon.zip/index.json
