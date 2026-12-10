@@ -35,6 +35,7 @@ https://BlueAmulet.github.io/UdonSharpOptimizer/index.json
 https://blys-rarin.github.io/SurarinVPM/index.json
 https://bmbb93.github.io/clearwater-vrc/index.json
 https://box.pesky.zone/index.json
+https://brightlabs-vrc.github.io/vpm-listing/index.json
 https://c-colloid.github.io/PBReplacer-VPM/index.json
 https://CascadianVR.github.io/UnityShapekeySearch/index.json
 https://ccvrc.github.io/vpm/index.json
@@ -210,6 +211,7 @@ https://raw.githubusercontent.com/ainoobmanpg/avatar-fork/main/vpm/index.json
 https://raw.githubusercontent.com/APOL-StarLight/VRC-Unity-Essentials/main/vcc.json
 https://raw.githubusercontent.com/AzuriteLab/azlab_vrc_repos/main/index.json
 https://raw.githubusercontent.com/GNimrodG/unity-vrc-mcp/vpm/index.json
+https://raw.githubusercontent.com/honomin3/Packages/main/index.json
 https://raw.githubusercontent.com/ksrgtech/vpm-repository/refs/heads/live/index.json
 https://raw.githubusercontent.com/kureh4/NN-Quest-Converter/main/Website/index.json
 https://raw.githubusercontent.com/SgZincanya/Zincat/main/docs/index.json
