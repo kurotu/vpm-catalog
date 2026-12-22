@@ -11,6 +11,7 @@ https://Andrey04o.github.io/Chess04o-vpm/index.json
 https://Andrey04o.github.io/TETR04o-vpm/index.json
 https://angelware-net.github.io/vpm-package-listing/index.json
 https://AnosionV.github.io/vpm/index.json
+https://Aonodensetsu.github.io/stitch/index.json
 https://api.vrlabs.dev/listings/category/Components
 https://api.vrlabs.dev/listings/category/Dependencies
 https://api.vrlabs.dev/listings/category/Essentials
@@ -79,6 +80,7 @@ https://foxscore.dev/vpm/index.json
 https://fuka-vr.github.io/vpm-repos/index.json
 https://furality.github.io/vcc-packages/index.json
 https://gabsith.github.io/GabSith-VCC-Listing/index.json
+https://generablack.github.io/VR-Video/index.json
 https://gfool6.github.io/vpm-repos/vpm-list.json
 https://gist.githubusercontent.com/JanSharp/a69f1861bc23acb1e1c157f715de62bc/raw/vcclisting.json
 https://github.raith.one/index.json
@@ -97,6 +99,7 @@ https://hellcat-m18.github.io/vpm-repos/index.json
 https://HelpingHandsVR.github.io/vpm/index.json
 https://hfcRed.github.io/VPM-Listing/index.json
 https://Hhotatea.github.io/AvatarPoseLibrary/index.json
+https://highalte.github.io/vpm-repository/index.json
 https://hinzka.github.io/NK-Installer/index.json
 https://hisacat.github.io/VCCListing/index.json
 https://hkrn.github.io/vpm.json
@@ -166,9 +169,11 @@ https://moruton1119.github.io/com.morulab.unity-tools/index.json
 https://naari3.github.io/mesh-dent/vpm.json
 https://nails.vrc-zapper.com/vpm/index.json
 https://natanetoon.com/index.json
+https://natuki53.github.io/vpm/index.json
 https://nekoare.github.io/vpm-listing/index.json
 https://nerdrx.github.io/nxclone/index.json
 https://neuru5278.github.io/main-vpm-repos/index.json
+https://nexrushvr.github.io/vpm/index.json
 https://nickel-jp.github.io/avatar-recovery-unity/index.json
 https://nidonocu.github.io/virtual-gryphon-packages/index.json
 https://nitda-lab.github.io/vpm/vpm.json
@@ -208,6 +213,7 @@ https://rara-vrc.github.io/rara-avatar-tools/index.json
 https://raspichu.github.io/vpm-listing/index.json
 https://rassi0429.github.io/KokoaVPMRepository/index.json
 https://raw.githubusercontent.com/ainoobmanpg/avatar-fork/main/vpm/index.json
+https://raw.githubusercontent.com/Alrons/Fuwakie-VrcRadialMenuStudio/main/vpm/index.json
 https://raw.githubusercontent.com/APOL-StarLight/VRC-Unity-Essentials/main/vcc.json
 https://raw.githubusercontent.com/AzuriteLab/azlab_vrc_repos/main/index.json
 https://raw.githubusercontent.com/GNimrodG/unity-vrc-mcp/vpm/index.json
@@ -346,6 +352,7 @@ https://vpm.sleightly.dev/index.json
 https://vpm.smisann.net/vpm.json
 https://vpm.techanon.dev/index.json
 https://vpm.tesca.io/vpm.json
+https://vpm.thetimevortex.net/index.json
 https://vpm.thry.dev/index.json
 https://vpm.tsvrc.com/index.json
 https://vpm.udon.zip/index.json
