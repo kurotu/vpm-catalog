@@ -94,7 +94,6 @@ https://fiakaiera.github.io/vpm-listing/index.json
 https://fkaoi.github.io/ftforge-vpm/vpm.json
 https://fkrisi11.github.io/VPM-Package-Listing/index.json
 https://foxscore.dev/vpm/index.json
-https://frosty704.github.io/vpm/index.json
 https://fuka-vr.github.io/vpm-repos/index.json
 https://furality.github.io/vcc-packages/index.json
 https://gabsith.github.io/GabSith-VCC-Listing/index.json
