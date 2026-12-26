@@ -47,24 +47,38 @@ GitHub Search UIではなく **GitHub Search API** を使う。ブラウザ不�
 
 > **重要**: ここでの「直近1か月」は**検索範囲**を絞るための条件であり、**報告対象の repository created_at を直近1か月に限定する意味ではない**。過去に作成されたリポジトリでも、直近1か月の更新・公開・告知によって今回初めて発見できた未収録URLであれば報告する。
 
-以下の複数クエリを **並列で `web_fetch`** して候補を収集する：
+以下の**すべてのクエリ**を実行して候補を収集する。
 
-```
-https://api.github.com/search/repositories?q=vpm+vrchat+pushed%3A>YYYY-MM-DD&sort=updated&order=desc&per_page=30
-https://api.github.com/search/repositories?q=vpm+package+listing+vrchat+pushed%3A>YYYY-MM-DD&sort=updated&order=desc&per_page=30
-https://api.github.com/search/repositories?q=vpm-listing+vrchat+pushed%3A>YYYY-MM-DD&sort=updated&order=desc&per_page=30
-https://api.github.com/search/repositories?q=VCC+listing+vrchat+pushed%3A>YYYY-MM-DD&sort=updated&order=desc&per_page=30
+| クエリ | 補足 |
+| --- | --- |
+| `vpm vrchat` | |
+| `vpm package listing vrchat` | |
+| `vpm-listing vrchat` | |
+| `VCC listing vrchat` | |
+| `vpm in:name` | 最も多くの候補が見つかる。`vpm-listing` や `vpm-repo` などの名前も含まれる |
+| `vrchat in:name` | |
+| `topic:vpm` | |
+| `topic:vrchat` | |
+| `vrchat has:pages` | 1000件を超えやすいため、下記のとおり期間を分割する |
+
+各クエリに `pushed:>YYYY-MM-DD` を付け、100件ずつ**最後のページまで**取得する:
+
+```bash
+gh api -X GET search/repositories -f q="vpm in:name pushed:>YYYY-MM-DD" -f sort=updated -f per_page=100 -F page=1
 ```
 
-レスポンスJSONの `items` 配列から以下の条件でGitHub Pages URLを絞り込む：
-- `has_pages: true` — GitHub PagesでVPM JSONを配信している可能性が高い
+- 検索APIのレート制限を避けるため、並列にせず3〜4秒の間隔を空けて呼び出す
+- Search APIは1クエリにつき1000件までしか返さない。`total_count` が1000を超えたら、`pushed:2026-11-26..2026-12-11` のように期間を分割し、各期間が1000件以下になるようにして全件取得する
+- 取得できなかったページやクエリがあれば、結果報告に明記する
+
+レスポンスJSONの `items` 配列を重複排除し、以下の方針でVPM JSONの候補URLを作る：
 - `fork: false` — フォークは除外
 - 対象外: vpm-catalogリポジトリ自身（`kurotu/vpm-catalog`）、vrc-get等のツール系リポジトリ
+- `has_pages: true` の場合: `https://<owner>.github.io/<repo>/index.json` と `vpm.json` を候補にする（リポジトリ名が `<owner>.github.io` ならルート直下）
+- `homepage` フィールドにカスタムドメインが入っている場合: そちらも候補にする
+- 名前・説明・topicに `vpm` / `vcc` / `vrc` / `listing` などを含む場合: Pagesを使わない配布もあるため、`has_pages` に関係なく `https://raw.githubusercontent.com/<owner>/<repo>/<default_branch>/index.json` と `vpm.json` も候補にする
 
-GitHubPagesのURLは `https://<owner>.github.io/<repo>/index.json` が標準。
-`homepage` フィールドにカスタムドメインが入っている場合はそちらも候補にする。
-
-> **ページネーション**: `total_count > 30` の場合は `&page=2` で続きを取得すること。
+候補は多くなるため、curlで並列に取得し、Step 5の条件を満たすJSONだけを残す。
 
 ---
 
@@ -309,12 +323,13 @@ Step 1で収集した既知URLセットと照合し、**既に収録済みのURL
 次のいずれかに該当するリポジトリは整備が行き届いていない可能性が高いため、**単に無視する**（報告しない）。
 
 - **パッケージが含まれていない**: `packages` が存在しない、空オブジェクトである、または各パッケージの `versions` が空でインストール可能なバージョンが1つもない
-- **公開から1週間未満**: リポジトリの公開日が実行日から7日以内である。公開日は次の順で判断する
-  1. GitHub上のリスティングリポジトリの `created_at`（GitHub API `https://api.github.com/repos/<owner>/<repo>`）
-  2. 収録パッケージのうち最も古いバージョンのリリース日（GitHub Releases の `published_at` 等）
-  3. 告知ポスト（Yahooリアルタイム等）の最も古い投稿日
+- **公開から1週間未満**: 次のいずれかが実行日から7日以内である。リポジトリ自体が古くても、最初のパッケージが公開されたばかりなら該当する
+  - GitHub上のリスティングリポジトリの `created_at`（GitHub API `https://api.github.com/repos/<owner>/<repo>`）
+  - 収録パッケージのうち最も古いバージョンのリリース日（GitHub Releases の `published_at` 等）。最新版だけを残す運用で最初の公開日が分からない場合は、この日付を使わない。GitHub Pagesの `Last-Modified` は再デプロイのたびに変わるため、公開日とみなさない
 
-  いずれでも判断できない場合は、このルールでは除外しない。
+  どちらも確認できない場合は、告知ポスト（Yahooリアルタイム等）の最も古い投稿日で判断する。
+
+  それでも判断できない場合は、このルールでは除外しない。
 
 これらは時間の経過とともに整備され、次回以降の探索で改めて評価すべきものである。そのため**除外理由付きの報告や `repositories-ignore.txt` への追加は行わない**（ignoreに入れると次回以降に発見できなくなるため）。
 
