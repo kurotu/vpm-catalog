@@ -1,29 +1,55 @@
+https://arcade.etworks.xyz/vpm.json # covered by https://vpm.etworks.xyz/vpm.json
 https://BUDDYWORKS-VR.github.io/vpm-listing/index.json # duplicate of https://repo.buddyworks.wtf/index.json
 https://chigirits.github.io/vpm-listing/index.json # moved to https://pasocommate.chigiri.tokyo/index.json
 https://Club-Maul.github.io/staff-scanner-v2/index.json # covered by https://club-maul.github.io/vpm-listing/index.json
 https://cympfh.github.io/vpm/index.json # duplicate of https://cympfh.cc/vpm/index.json
+https://days.etworks.xyz/vpm.json # covered by https://vpm.etworks.xyz/vpm.json
+https://edx-x11.github.io/E_DX-s-weather-script/vpm.json # covered by https://vpm.etworks.xyz/vpm.json
 https://ElMoha943.github.io/valenvrc_package_listing/index.json # duplicate of https://valenvrc.com/index.json
 https://ess-ka.github.io/EsskaPackageListing/index.json # archived repository
 https://gomorroth.github.io/vpm-repos/index.json
+https://guess.etworks.xyz/vpm.json # covered by https://vpm.etworks.xyz/vpm.json
 https://guraril.github.io/vpm-repo/vpm.json # github user not found
 https://hai-vr.github.io/vpm-listing-developeronly/index.json # developer-only test listing, not for end users
 https://horicraft.github.io/asset-notebook-vpm/index.json # mirror of https://horicraft.github.io/asset-catalog-vpm/index.json
 https://horicraft.github.io/vpm-beta/index.json # tester-only beta listing
+https://KOZ39.github.io/Icon-Generator/index.json # covered by https://koz39.github.io/vpm-listing/index.json
 https://kurone-kito.github.io/launchpad-icons/index.json # covered by https://kurone-kito.github.io/vpm/index.json
 https://kurone-kito.github.io/udonsharp-toybox/index.json # covered by https://kurone-kito.github.io/vpm/index.json
 https://kurone-kito.github.io/vpm-project-template/index.json # unmodified VRChat package template, not a real listing
 https://kurone-kito.github.io/vrc-ui/index.json
 https://kurotu.github.io/vpm-repos/index.json # duplicate of https://kurotu.github.io/vpm-repos/vpm.json
+https://kurotu.github.io/VRCQuestTools/index.json # covered by https://kurotu.github.io/vpm-repos/vpm.json
 https://Limitex.github.io/vpm/index.json # duplicate of https://vpm.limitex.dev/index.json
+https://llealloo.github.io/audiolink/index.json # covered by https://vrchat-community.github.io/vpm-listing-curated/index.json
 https://LunarstarFurry.github.io/Unity-MCP-VPM/index.json # fork repackaging com.coplaydev.unity-mcp, covered by https://raw.githubusercontent.com/haroon911/unity-mcp-vpm/main/index.json
 https://magmamcnet.github.io/VPM/index.json # github user not found
 https://meronmks.github.io/vpm-repos/vpm.json
+https://mi-0698.github.io/animationcutter/index.json # covered by https://mi-0698.github.io/vpm-catalog/index.json
+https://mi-0698.github.io/animator_parameters/index.json # covered by https://mi-0698.github.io/vpm-catalog/index.json
+https://mi-0698.github.io/animswap/index.json # covered by https://mi-0698.github.io/vpm-catalog/index.json
+https://mi-0698.github.io/animtester/index.json # covered by https://mi-0698.github.io/vpm-catalog/index.json
+https://mi-0698.github.io/Anim_default/index.json # covered by https://mi-0698.github.io/vpm-catalog/index.json
+https://mi-0698.github.io/autowritedefaultsdisabler/index.json # covered by https://mi-0698.github.io/vpm-catalog/index.json
+https://mi-0698.github.io/avatarperformanceanalyzer/index.json # covered by https://mi-0698.github.io/vpm-catalog/index.json
+https://mi-0698.github.io/avatarposemaker/index.json # covered by https://mi-0698.github.io/vpm-catalog/index.json
+https://mi-0698.github.io/avcleaner/index.json # covered by https://mi-0698.github.io/vpm-catalog/index.json
+https://mi-0698.github.io/batchassetrenamer/index.json # covered by https://mi-0698.github.io/vpm-catalog/index.json
+https://mi-0698.github.io/component_linker/index.json # covered by https://mi-0698.github.io/vpm-catalog/index.json
+https://mi-0698.github.io/materialbatchreplacer/index.json # covered by https://mi-0698.github.io/vpm-catalog/index.json
+https://mi-0698.github.io/nameoverride/index.json # covered by https://mi-0698.github.io/vpm-catalog/index.json
+https://mi-0698.github.io/renamer/index.json # covered by https://mi-0698.github.io/vpm-catalog/index.json
+https://mi-0698.github.io/tooldock_manager/index.json # covered by https://mi-0698.github.io/vpm-catalog/index.json
+https://mi-0698.github.io/unitydiary/index.json # covered by https://mi-0698.github.io/vpm-catalog/index.json
 https://mintlily.github.io/vrchat-vpm-listing/index.json # duplicate of https://mintlily.lgbt/projects/vrchat-vpm-listing/index.json
 https://mitsuya0077.github.io/VR-Vlog-lilToon-Exporter/index.json # duplicate of https://vrvlog.fun/exporter/index.json
 https://miya-kan.github.io/vpm-repository/index.json # github repository not found
+https://mooma-0750.github.io/mooma-vpm-dev/index.json # in-development listing for the author's personal use
 https://Narazaka.github.io/vpm-repos/index.json # duplicate of https://vpm.narazaka.net/index.json
 https://natane010.github.io/natane_toon_shader/index.json # canonical URL is https://natanetoon.com/index.json
+https://natuki53.github.io/Booth-Import-Aassistant/vpm.json # broken download URL, superseded by https://natuki53.github.io/Booth_Import_Assistant/index.json
 https://nekobako.github.io/vpm-listing/index.json # duplicate of https://vpm.nekobako.net/index.json
+https://NexRushVr.github.io/unity-mcp-vpm/index.json # third-party mirror of com.coplaydev.unity-mcp, not VRChat-specific
 https://nickel-jp.github.io/copyright-check-bypass/index.json # auto-accepts the VRChat SDK copyright agreement dialog
 https://orange3134.github.io/vpm/index.json # duplicate of https://vpm.pipipigiken.jp/vpm.json
 https://page.853lab.com/vpm.json
@@ -39,9 +65,11 @@ https://r-fallingstar.github.io/unity-mcp-alcom/index.json # fork repackaging co
 https://raphiiko.github.io/VRTI-Avatar-Menu/index.json # covered by https://vcc.raphii.co/index.json
 https://raw.githubusercontent.com/Cayahuanca/Unity/main/vpm-packages.json
 https://raw.githubusercontent.com/haroon911/unity-mcp-vpm/main/index.json # third-party package mirror, not VRChat-specific
+https://raw.githubusercontent.com/Waaayne/vpm-repo/main/index.json # third-party copy of RATS, covered by https://vpm.razgriz.one/index.json
 https://RealWhyKnot.github.io/whyknot-vpm/index.json # duplicate of https://vpm.whyknot.dev/index.json
 https://redwyre.github.io/vpm/index.json # no packages
 https://rinchan-hoshino.github.io/vpm/index.json # duplicate of https://vpm.k-neco.com/index.json
+https://seeds.etworks.xyz/vpm.json # covered by https://vpm.etworks.xyz/vpm.json
 https://sgzincanya.github.io/Zincat/index.json # alias of https://raw.githubusercontent.com/SgZincanya/Zincat/main/docs/index.json
 https://sizimityper.github.io/reflector-shader/index.json # covered by https://sizimityper.github.io/vpm/index.json
 https://soumt-r.github.io/RC-Tools-VPM/index.json # duplicate of https://vpm.rerac.dev/index.json
@@ -49,20 +77,32 @@ https://t2penbix99wcoxkv3a4g.github.io/VPM.FaceEmoMMDAutoDisabler/index.json # c
 https://T2PeNBiX99wcoxKv3A4g.github.io/VPM.Localization/index.json # covered by https://t2penbix99wcoxkv3a4g.github.io/VPM/index.json
 https://t2penbix99wcoxkv3a4g.github.io/VPM.ModularAvatarExtensions/index.json # covered by https://t2penbix99wcoxkv3a4g.github.io/VPM/index.json
 https://t2penbix99wcoxkv3a4g.github.io/VPM.SimpleNightVision/index.json # covered by https://t2penbix99wcoxkv3a4g.github.io/VPM/index.json
+https://t2penbix99wcoxkv3a4g.github.io/VPM.UIToolkitPatches/index.json # covered by https://t2penbix99wcoxkv3a4g.github.io/VPM/index.json
 https://T2PeNBiX99wcoxKv3A4g.github.io/VPM.Utils/index.json # covered by https://t2penbix99wcoxkv3a4g.github.io/VPM/index.json
 https://T2PeNBiX99wcoxKv3A4g.github.io/VPM.VRCAvatarDescriptorForceMultiEditing/index.json # covered by https://t2penbix99wcoxkv3a4g.github.io/VPM/index.json
+https://t2penbix99wcoxkv3a4g.github.io/VPM.VRCFuryDisabler/index.json # covered by https://t2penbix99wcoxkv3a4g.github.io/VPM/index.json
 https://t2penbix99wcoxkv3a4g.github.io/VPM.WorldFluid/index.json # covered by https://t2penbix99wcoxkv3a4g.github.io/VPM/index.json
 https://T2PeNBiX99wcoxKv3A4g.github.io/VPM.YKYToolKit/index.json # covered by https://t2penbix99wcoxkv3a4g.github.io/VPM/index.json
 https://Tatamo.github.io/vpm-listing/index.json # duplicate of https://vpm.udon.zip/index.json
 https://techanon.github.io/vrc-assets/index.json # duplicate of https://vpm.techanon.dev/index.json
 https://teetee-ropan.github.io/TeeTools-vpm/index.json # alias of https://raw.githubusercontent.com/TeeTee-Ropan/TeeTools-vpm/main/index.json
 https://u-kotovsky.github.io/vpm-listing/index.json # only contains VRChat SDK packages (UdonSharp, ClientSim)
+https://unx.etworks.xyz/vpm.json # covered by https://vpm.etworks.xyz/vpm.json
 https://uslashdeleted.github.io/vcc-listing/index.json # github user not found
+https://videorbi.etworks.xyz/vpm.json # covered by https://vpm.etworks.xyz/vpm.json
 https://vpm.dreadscripts.com/listings/main.json
 https://vpm.kyre.moe/vpm.json # alias (CNAME) of https://kyure-a.github.io/vpm-repos/vpm.json
 https://vpm.magmamc.dev/index.json # URL is https://MagmaVRC.github.io/VPM/index.json
 https://vpm.nadena.dev/vpm-prerelease.json
 https://VR-Vlog.github.io/VR-Vlog-Avatar-Exporter/index.json # same packages as https://vrvlog.fun/exporter/index.json
+https://VRC-Staples.github.io/AvatarSettingsManager-Lite/index.json # covered by https://vrc-staples.github.io/vpm-packages/index.json
+https://vrcd-community.github.io/vpm-packages/index.json # all packages are marked as no longer supported
 https://vrchat-community.github.io/template-package-listing/index.json # official VRChat example listing template, not a real listing
 https://vrchat-community.github.io/template-package/index.json # official VRChat example package template, not a real listing
+https://vrclearn.github.io/AnimationDecorator/index.json # covered by https://vrclearn.github.io/UnityDecorator/index.json
+https://vrclearn.github.io/InspectorDecorator/index.json # covered by https://vrclearn.github.io/UnityDecorator/index.json
+https://vrclearn.github.io/ProjectDecorator/index.json # covered by https://vrclearn.github.io/UnityDecorator/index.json
+https://vrclearn.github.io/Template-VPM-Listing/index.json # only contains VRChat SDK packages
+https://vrclearn.github.io/VRCIcons/index.json # covered by https://vrclearn.github.io/UnityDecorator/index.json
+https://yuki-2525.github.io/vpm/index.json # superseded by https://vpm.sakurayuki.dev/vpm.json
 https://yukoike224.github.io/vpm-avatar-editor-tools/index.json # github repository not found

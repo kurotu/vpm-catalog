@@ -54,7 +54,7 @@ Following `package.json` fields are recommended to be shown in the catalog page:
 | `changelogUrl` | Custom location for this package’s changelog specified as a URL. |
 | `documentationUrl` | Custom location for this package’s documentation specified as a URL. |
 | `license` | Identifier for an OSS license using the [SPDX identifier format](https://spdx.org/licenses/), or a string such as "See LICENSE.md file". |
-| `licenseUrl` | Custom location for this package’s license information specified as a URL. |
+| `licensesUrl` | Custom location for this package’s license information specified as a URL. |
 
 ## How to remove my packages or repositories?
 
