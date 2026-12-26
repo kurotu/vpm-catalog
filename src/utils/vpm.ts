@@ -36,6 +36,8 @@ export interface UPMPackage {
   keywords: string[] | undefined,
   license: string | undefined,
   licensesUrl: string | undefined,
+  // Not a UPM field. Some published packages use this name by mistake.
+  licenseUrl?: string,
   unityRelease?: string,
 }
 
@@ -43,6 +45,13 @@ export interface People {
   name: string,
   email: string | undefined,
   url: string | undefined,
+}
+
+/**
+ * Return the license URL declared by the package. The official `licensesUrl` takes precedence.
+ */
+export const getLicensesUrl = (pkg: UPMPackage) => {
+  return pkg.licensesUrl ?? pkg.licenseUrl;
 }
 
 export const getAllPackages = (repositories: VPMRepository[]) => {

@@ -4,7 +4,7 @@ import { SemVer } from "semver";
 import type { Language } from "~/i18n/ui";
 import { useTranslations } from "~/i18n/utils";
 import type { LicenseListItem } from "~/utils/license";
-import { findLatestPackage, getAllPackages, getDeprecatorPackages, getPackages, idToFileName, type VPMPackage, type VPMRepository } from "~/utils/vpm";
+import { findLatestPackage, getAllPackages, getDeprecatorPackages, getLicensesUrl, getPackages, idToFileName, type VPMPackage, type VPMRepository } from "~/utils/vpm";
 
 interface Props {
   pkg: VPMPackage;
@@ -68,8 +68,9 @@ const missingLegacyPackages = pkg.legacyPackages ?
   pkg.legacyPackages.filter((dep) => !pkgs.find((p) => p.name === dep))
 : [];
 
-const licenseLabel = pkg.license ?? pkg.licensesUrl ?? t('component.package-side-pane.undefined');
-const licensesUrl = pkg.licensesUrl ?? license?.reference;
+const declaredLicensesUrl = getLicensesUrl(pkg);
+const licenseLabel = pkg.license ?? declaredLicensesUrl ?? t('component.package-side-pane.undefined');
+const licensesUrl = declaredLicensesUrl ?? license?.reference;
 
 const deprecators = getDeprecatorPackages(pkg, allRepos);
 const showNotes = deprecators.length > 0;
