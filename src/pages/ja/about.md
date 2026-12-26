@@ -55,7 +55,7 @@ VPM CatalogはVPMリポジトリからパッケージのメタデータを取得
 | `changelogUrl` | URLで指定したパッケージの変更ログのカスタムの保存場所。 |
 | `documentationUrl` | URLで指定したパッケージのドキュメントのカスタムの保存場所。 |
 | `license` | [SPDX識別子形式](https://spdx.org/licenses/)を使用したOSSライセンスの識別子、または "See LICENSE.md file" のような文字列。 |
-| `licenseUrl` | URLで指定したパッケージのライセンス情報の保存場所。 |
+| `licensesUrl` | URLで指定したパッケージのライセンス情報の保存場所。 |
 
 ## パッケージやリポジトリを削除するには？
 
