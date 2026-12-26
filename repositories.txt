@@ -152,7 +152,6 @@ https://MagmaVRC.github.io/VPM/index.json
 https://malaybaku.github.io/baku-vpm/index.json
 https://mametsubu8.github.io/vpm-listing/vpm.json
 https://marble810.github.io/vpmlist/index.json
-https://markoapple.github.io/vpm/index.json
 https://mattshark89.github.io/OpenFlight-VRC/index.json
 https://mayoi3.github.io/mayoi-vpm-repo/index.json
 https://meadowsage.github.io/mashirotheater-vpm/index.json
