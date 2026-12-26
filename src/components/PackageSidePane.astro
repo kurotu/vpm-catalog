@@ -4,6 +4,7 @@ import { SemVer } from "semver";
 import type { Language } from "~/i18n/ui";
 import { useTranslations } from "~/i18n/utils";
 import type { LicenseListItem } from "~/utils/license";
+import { getHomepageUrl, getReleaseRepositoryUrl, getSourceUrl } from "~/utils/links";
 import { findLatestPackage, getAllPackages, getDeprecatorPackages, getLicensesUrl, getPackages, idToFileName, type VPMPackage, type VPMRepository } from "~/utils/vpm";
 
 interface Props {
@@ -72,6 +73,10 @@ const declaredLicensesUrl = getLicensesUrl(pkg);
 const licenseLabel = pkg.license ?? declaredLicensesUrl ?? t('component.package-side-pane.undefined');
 const licensesUrl = declaredLicensesUrl ?? license?.reference;
 
+const homepageUrl = getHomepageUrl(pkg);
+const sourceUrl = getSourceUrl(pkg);
+const releaseRepositoryUrl = sourceUrl ? undefined : getReleaseRepositoryUrl(pkg);
+
 const deprecators = getDeprecatorPackages(pkg, allRepos);
 const showNotes = deprecators.length > 0;
 
@@ -117,6 +122,27 @@ const showNotes = deprecators.length > 0;
     : t('component.package-side-pane.undefined')
   }
 </p>
+
+{
+  homepageUrl && (
+    <h2 id="vpm-catalog-package-homepage">{t('component.package-side-pane.homepage')}</h2>
+    <p class="break-words"><a target="_blank" href={homepageUrl}>{homepageUrl}</a></p>
+  )
+}
+
+{
+  sourceUrl && (
+    <h2 id="vpm-catalog-package-source-code">{t('component.package-side-pane.source-code')}</h2>
+    <p class="break-words"><a target="_blank" href={sourceUrl}>{sourceUrl}</a></p>
+  )
+}
+
+{
+  releaseRepositoryUrl && (
+    <h2 id="vpm-catalog-package-github-repository">{t('component.package-side-pane.github-repository')}</h2>
+    <p class="break-words"><a target="_blank" href={releaseRepositoryUrl}>{releaseRepositoryUrl}</a></p>
+  )
+}
 
 <h2 id="vpm-catalog-package-repositories">{t('component.package-side-pane.repositories')}</h2>
 <ul>
