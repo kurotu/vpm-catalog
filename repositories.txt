@@ -139,7 +139,6 @@ https://hyde4280.github.io/garakshop-vpm/index.json
 https://illusive-isc.github.io/vpm-repos/index.json
 https://imifun256.github.io/vpm-repo/index.json
 https://itsrenjilabs.github.io/vpm/index.json
-https://jabulba.github.io/AvatarAccessoryFitter/index.json
 https://jazjasmine.github.io/VCC/index.json
 https://JeTeeS.github.io/TES-VPM-Package-Listing/index.json
 https://JustYaz.github.io/mobile-avatar-studio/index.json
@@ -470,7 +469,6 @@ https://VRCLearn.github.io/filamented/index.json
 https://vrclearn.github.io/Gesture-Manager-Pro/index.json
 https://vrclearn.github.io/HierarchyDecorator/index.json
 https://vrclearn.github.io/MCP-For-Unity-Launcher/index.json
-https://vrclearn.github.io/Template-VPM-Package/index.json
 https://vrclearn.github.io/UnityDecorator/index.json
 https://vrctxl.github.io/VPM/index.json
 https://vrsuya.com/vpm/vpm.json
