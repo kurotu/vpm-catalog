@@ -67,4 +67,14 @@ test.describe('パッケージ詳細ページ', () => {
     await expect(page.locator('#vpm-catalog-package-author')).toBeVisible();
     await expect(page.locator('#vpm-catalog-package-license')).toBeVisible();
   });
+
+  test('zip が GitHub Releases にあるパッケージでは GitHub リポジトリへのリンクが表示される', async ({ page }) => {
+    const response = await page.goto('/packages/com.github.kurotu.vrc-quest-tools');
+    if (response?.status() === 404) {
+      console.log('⚠ パッケージデータが存在しないため、GitHub リポジトリのリンクテストをスキップします');
+      return;
+    }
+    await expect(page.locator('#vpm-catalog-package-github-repository + p a'))
+      .toHaveAttribute('href', 'https://github.com/kurotu/VRCQuestTools');
+  });
 });
