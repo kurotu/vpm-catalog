@@ -9,7 +9,7 @@ export const en = {
   'component.package-side-pane.documentation': 'Documentation',
   'component.package-side-pane.homepage': 'Homepage',
   'component.package-side-pane.source-code': 'Source Code',
-  'component.package-side-pane.github-repository': 'GitHub Repository',
+  'component.package-side-pane.github': 'GitHub',
   'component.package-side-pane.undefined': 'Undefined',
   'component.package-side-pane.repositories': 'Repositories',
   'component.package-side-pane.version': 'Version',

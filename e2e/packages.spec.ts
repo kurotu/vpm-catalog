@@ -74,7 +74,7 @@ test.describe('パッケージ詳細ページ', () => {
       console.log('⚠ パッケージデータが存在しないため、GitHub リポジトリのリンクテストをスキップします');
       return;
     }
-    await expect(page.locator('#vpm-catalog-package-github-repository + p a'))
+    await expect(page.locator('#vpm-catalog-package-github + p a'))
       .toHaveAttribute('href', 'https://github.com/kurotu/VRCQuestTools');
   });
 });
