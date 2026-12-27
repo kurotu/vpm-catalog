@@ -32,6 +32,8 @@ export interface UPMPackage {
   changelogUrl: string | undefined,
   dependencies: { [key: string]: string; } | undefined,
   documentationUrl: string | undefined,
+  homepage?: string,
+  repository?: string | { type?: string, url?: string, directory?: string },
   hideInEditor: boolean | undefined,
   keywords: string[] | undefined,
   license: string | undefined,

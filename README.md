@@ -53,6 +53,8 @@ Following `package.json` fields are recommended to be shown in the catalog page:
 | `author` | The author of the package. |
 | `changelogUrl` | Custom location for this package’s changelog specified as a URL. |
 | `documentationUrl` | Custom location for this package’s documentation specified as a URL. |
+| `homepage` | The homepage of the package specified as a URL. |
+| `repository` | The source code repository of the package, as a URL or an object like `{ "type": "git", "url": "https://..." }`. |
 | `license` | Identifier for an OSS license using the [SPDX identifier format](https://spdx.org/licenses/), or a string such as "See LICENSE.md file". |
 | `licensesUrl` | Custom location for this package’s license information specified as a URL. |
 
