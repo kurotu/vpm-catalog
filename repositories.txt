@@ -322,6 +322,7 @@ https://SaturnianJP.github.io/NailSetupTool/index.json
 https://SaturnianJP.github.io/NewKiseteneExVPM/index.json
 https://sayabeans.github.io/vpm/index.json
 https://scarlet-crystal.github.io/VCC-Package-Listing/index.json
+https://seanb0112.github.io/vpm/index.json
 https://sebanne1225.github.io/sebanne-listing/index.json
 https://SemmieDev.github.io/vpm-listing/index.json
 https://sh0ou.github.io/vpm-repos/vpm.json
