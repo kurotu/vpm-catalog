@@ -5,6 +5,7 @@ https://AFriendlyPug.github.io/vrchat-packages/index.json
 https://aiczk.com/vpm/index.json
 https://akanecoo.github.io/AvatarBuildObfuscator/index.json
 https://akiiray.github.io/vpm-repository/index.json
+https://aklva.github.io/vpm/index.json
 https://alakipaca.github.io/vpm/index.json
 https://alanbacker.github.io/vpm/index.json
 https://almighty.you/vpm/index.json
@@ -14,6 +15,7 @@ https://amehuri.github.io/amehuri_tools/index.json
 https://An-Labo.github.io/An-Labo-NailTool/vpm.json
 https://Andrey04o.github.io/Chess04o-vpm/index.json
 https://Andrey04o.github.io/TETR04o-vpm/index.json
+https://angelstheatre.github.io/vpm/index.json
 https://angelware-net.github.io/vpm-package-listing/index.json
 https://AnosionV.github.io/vpm/index.json
 https://Aonodensetsu.github.io/stitch/index.json
@@ -48,6 +50,7 @@ https://blys-rarin.github.io/SurarinVPM/index.json
 https://bmbb93.github.io/clearwater-vrc/index.json
 https://box.pesky.zone/index.json
 https://brightlabs-vrc.github.io/vpm-listing/index.json
+https://brsk2099.github.io/avatar-auto-thumbnailer/index.json
 https://c-colloid.github.io/PBReplacer-VPM/index.json
 https://CascadianVR.github.io/UnityShapekeySearch/index.json
 https://ccvrc.github.io/vpm/index.json
@@ -61,6 +64,7 @@ https://chillmix-crypto.github.io/avatarscope-vpm/index.json
 https://cielo-h.github.io/vpmRepo/index.json
 https://club-maul.github.io/vpm-listing/index.json
 https://codec-xyz.github.io/photo_frame_manager/index.json
+https://compatiblew.github.io/vrc-mini-golf/index.json
 https://cqmhv.github.io/vrc-mobile-expression-converter/index.json
 https://cstria0106.github.io/vpm-repos/index.json
 https://CucumberWorks.github.io/vpm/index.json
@@ -88,6 +92,8 @@ https://eekebin.github.io/kebinImports/index.json
 https://emerytheec.github.io/vpm-listing/index.json
 https://enitimeago.github.io/vpm-repos/index.json
 https://esperecyan.github.io/VRMConverterForVRChat/registry.json
+https://essentials.frenchoasis.studio/index.json
+https://eurofurence-vr.github.io/vpm/index.json
 https://exor455.github.io/Kaido/index.json
 https://eyemono-moe.github.io/vpm/vpm.json
 https://facs01-01.github.io/FACS-VPM-Listing/index.json
@@ -95,6 +101,7 @@ https://fiakaiera.github.io/vpm-listing/index.json
 https://fkaoi.github.io/ftforge-vpm/vpm.json
 https://fkrisi11.github.io/VPM-Package-Listing/index.json
 https://foxscore.dev/vpm/index.json
+https://fpslynxxx.github.io/UnityAvatarClippingUtility/index.json
 https://fuka-vr.github.io/vpm-repos/index.json
 https://furality.github.io/vcc-packages/index.json
 https://gabsith.github.io/GabSith-VCC-Listing/index.json
@@ -104,9 +111,11 @@ https://gfool6.github.io/vpm-repos/vpm-list.json
 https://gist.githubusercontent.com/JanSharp/a69f1861bc23acb1e1c157f715de62bc/raw/vcclisting.json
 https://github.pito.run/vrc-restraint-scripts/index.json
 https://github.raith.one/index.json
+https://glaz-egy.github.io/alice-utils/index.json
 https://GlinTFraulein.github.io/vpm/index.json
 https://GotoFinal.github.io/GotoScriptsVRC/index.json
 https://GRIMREAPER35487.github.io/Synthos-VRC-Packages/index.json
+https://grimwaldvr.github.io/LumaRig/index.json
 https://gryphprime.github.io/avatar-wardrobe-vpm/index.json
 https://gryphprime.github.io/vrc-fpv-drone/index.json
 https://guiltycrownsa.github.io/KuraActionManager/index.json
@@ -139,7 +148,9 @@ https://HugPhiluu.github.io/PhilSort/index.json
 https://hyde4280.github.io/garakshop-vpm/index.json
 https://illusive-isc.github.io/vpm-repos/index.json
 https://imifun256.github.io/vpm-repo/index.json
+https://imryuma.github.io/vpm-listing/index.json
 https://itsrenjilabs.github.io/vpm/index.json
+https://jabulba.github.io/AvatarAccessoryFitter/index.json
 https://jazjasmine.github.io/VCC/index.json
 https://JeTeeS.github.io/TES-VPM-Package-Listing/index.json
 https://JustYaz.github.io/mobile-avatar-studio/index.json
@@ -167,6 +178,7 @@ https://kurone-kito.github.io/vpm/index.json
 https://kurotu.github.io/vpm-repos/vpm.json
 https://kxn4t.github.io/vpm-repos/index.json
 https://kyure-a.github.io/vpm-repos/vpm.json
+https://l1zerox.github.io/wardrobe-switch-tool/index.json
 https://labthe3rd.github.io/PZCameraSystem/index.json
 https://LauraRozier.github.io/LauraVRCUtils/index.json
 https://lazyoptimiser.euan.net/index.json
@@ -180,6 +192,7 @@ https://lilxyzw.github.io/vpm-repos-shadercore-modules/vpm.json
 https://lilxyzw.github.io/vpm-repos/vpm.json
 https://limit7412.github.io/vcc-vpm/index.json
 https://LiveDimensions.github.io/VRRefAssist/index.json
+https://lovemqll.github.io/vpm/index.json
 https://LuiStudio.github.io/VPM-Package-Listing/index.json
 https://lumakroma.github.io/SPS2-Setup-Assistant/index.json
 https://lyrastellate.github.io/vpm-repos/index.json
@@ -193,6 +206,7 @@ https://maudevvr.github.io/udon-profiler/index.json
 https://mayoi3.github.io/mayoi-vpm-repo/index.json
 https://meadowsage.github.io/mashirotheater-vpm/index.json
 https://meatwo310.net/vpm/index.json
+https://mememelmelmel.github.io/vpm/index.json
 https://meowvelyn.github.io/vpm/index.json
 https://merciagrimauge.github.io/vpm-repository/index.json
 https://meronmks.github.io/vpm/index.json
@@ -204,6 +218,7 @@ https://mikeee324.github.io/OpenPutt/index.json
 https://miner28.github.io/MinerPackages/index.json
 https://minetake01.github.io/vpm-repos/vpm.json
 https://mini32stray.github.io/vpm/index.json
+https://miniontoby.github.io/VRChatMultiCamMixer/index.json
 https://minminmean.github.io/minminmart/index.json
 https://mintlily.lgbt/projects/vrchat-vpm-listing/index.json
 https://MITUBASINA.github.io/MitToon/index.json
@@ -211,6 +226,7 @@ https://mmmaellon.github.io/MMMaellonVCCListing/index.json
 https://mochiescode.github.io/Mochies-Unity-Shaders/index.json
 https://moffox.github.io/mof-tools-vpm/index.json
 https://momoko-qwq.github.io/celiaatelier-toolbox/index.json
+https://mooma-0750.github.io/vrc-mmd-world/index.json
 https://moruton1119.github.io/com.morulab.unity-tools/index.json
 https://moyokurumi.github.io/moyoyasan-vpm/index.json
 https://n1ades.github.io/vpm-listing/index.json
@@ -221,6 +237,7 @@ https://natanetoon.com/index.json
 https://natuki53.github.io/Booth_Import_Assistant/index.json
 https://natuki53.github.io/vpm/index.json
 https://nekoare.github.io/vpm-listing/index.json
+https://nekotiki.github.io/ToolKitOSC-Remote/index.json
 https://nerdrx.github.io/nxclone/index.json
 https://neuru5278.github.io/main-vpm-repos/index.json
 https://nexrushvr.github.io/vpm/index.json
@@ -243,6 +260,7 @@ https://omeletteak.github.io/vpm-listing/index.json
 https://OrcaFox-TailandTide.github.io/package-bundler/index.json
 https://orels1.github.io/orels-Unity-Shaders/index.json
 https://osakishoukai.github.io/vpm/index.json
+https://ot-t-labs.github.io/vpm/index.json
 https://packages.buicha.jp/vpm.json
 https://page.853lab.com/vpm-repos/vpm.json
 https://pandanakami.github.io/UdonSharpPlus/index.json
@@ -256,8 +274,11 @@ https://pokeyi.dev/vpm-packages/index.json
 https://prismic247.github.io/ScaledColliderSystem/index.json
 https://project-vrcz.github.io/vpm-listing/index.json
 https://projektcommunity.github.io/avatar-swag-vpm/index.json
+https://pseny.github.io/vpm-repository/index.json
+https://pupbrutus.github.io/BrutusTagSystem/index.json
 https://puripuripurin.github.io/vpm/index.json
 https://purpzie.com/vpm/index.json
+https://qq1299235059.github.io/hajimi_vrc_package/index.json
 https://qsyi.github.io/vpm-repos/index.json
 https://r-delta-c.github.io/vpm_repository/index.json
 https://r-fallingstar.github.io/VRC-Asset-Manager-vpm/index.json
@@ -270,20 +291,27 @@ https://rara-vrc.github.io/rara-avatar-tools/index.json
 https://RARA-vrc.github.io/rara-desk-pen/index.json
 https://raspichu.github.io/vpm-listing/index.json
 https://rassi0429.github.io/KokoaVPMRepository/index.json
+https://raw.githubusercontent.com/3louRolTon/vrchat-sdk-shared-login/main/index.json
 https://raw.githubusercontent.com/ainoobmanpg/avatar-fork/main/vpm/index.json
 https://raw.githubusercontent.com/Alrons/Fuwakie-VrcRadialMenuStudio/main/vpm/index.json
 https://raw.githubusercontent.com/APOL-StarLight/VRC-Unity-Essentials/main/vcc.json
 https://raw.githubusercontent.com/AzuriteLab/azlab_vrc_repos/main/index.json
+https://raw.githubusercontent.com/dangerousplay/lore-unity/main/vpm.json
+https://raw.githubusercontent.com/Ghroth-follower/contrejour/vpm/vpm.json
 https://raw.githubusercontent.com/GNimrodG/unity-vrc-mcp/vpm/index.json
 https://raw.githubusercontent.com/honomin3/Packages/main/index.json
+https://raw.githubusercontent.com/ImDragonxd07/vpm-repo/main/index.json
 https://raw.githubusercontent.com/ksrgtech/vpm-repository/refs/heads/live/index.json
 https://raw.githubusercontent.com/kureh4/NN-Quest-Converter/main/Website/index.json
 https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/index.json
 https://raw.githubusercontent.com/MCASE28/VCC-MCP/main/index.json
 https://raw.githubusercontent.com/raiceynd-eng/kaihenkit/main/index.json
+https://raw.githubusercontent.com/ryo-qwq/vrc-asset-compresser/main/vpm.json
+https://raw.githubusercontent.com/Sebane1/VRCSlimeVRToeRigSupport/main/index.json
 https://raw.githubusercontent.com/SgZincanya/Zincat/main/docs/index.json
 https://raw.githubusercontent.com/szyey/jeni-tools-vpm/main/index.json
 https://raw.githubusercontent.com/TeeTee-Ropan/TeeTools-vpm/main/index.json
+https://raw.githubusercontent.com/tktk11/vpm-repos/main/index.json
 https://raw.githubusercontent.com/Tsukina-7mochi/glitch-shader/main/vpm.json
 https://raw.githubusercontent.com/Tsukina-7mochi/qvpen-safe-delete/main/vpm.json
 https://raw.githubusercontent.com/VRC-messeth/PickupStormBlocker/main/index.json
@@ -298,6 +326,7 @@ https://remuria.natsuneko.com/repositories/com.natsuneko.vpm.json
 https://remuria.natsuneko.com/repositories/com.natsuneko.vpm.worlds.json
 https://repo.buddyworks.wtf/index.json
 https://rerigferl.github.io/vpm/vpm.json
+https://research-outpost.github.io/arclight-optimizer-vpm/index.json
 https://ribeKim.github.io/vpm/index.json
 https://rimelate.github.io/vpm-repos/index.json
 https://rinya-mitsuki.github.io/vpm-repository/index.json
@@ -326,6 +355,7 @@ https://scarlet-crystal.github.io/VCC-Package-Listing/index.json
 https://seanb0112.github.io/vpm/index.json
 https://sebanne1225.github.io/sebanne-listing/index.json
 https://SemmieDev.github.io/vpm-listing/index.json
+https://serre-xa.github.io/EasyCarry-System-VPM-Runtime/index.json
 https://sh0ou.github.io/vpm-repos/vpm.json
 https://shiboneko.github.io/vrc-packages/index.json
 https://shikielectronics.github.io/vpm-repository/vpm.json
@@ -412,6 +442,7 @@ https://vpm.kaikoga.net/index.json
 https://vpm.kesera2.dev/index.json
 https://vpm.kiba.red/index.json
 https://vpm.kittyn.cat/index.json
+https://vpm.konosuke.dev/index.json
 https://vpm.koyashiro.net/index.json
 https://vpm.kwxxw.net/index.json
 https://vpm.ladyluh.dev/index.json
@@ -422,6 +453,7 @@ https://vpm.m4rshal.com/vpm.json
 https://vpm.maaaaa.net/index.json
 https://vpm.matcha-soft.com/repos.json
 https://vpm.micksam7.com/index.json
+https://vpm.mii.dev/index.json
 https://vpm.mikubeam.de/index.json
 https://vpm.mimylab.com/index.json
 https://vpm.mosin.jp/index.json
@@ -431,6 +463,7 @@ https://vpm.nekobako.net/index.json
 https://vpm.nekomimi.studio/index.json
 https://vpm.niri.la/vpm.json
 https://vpm.noctlab.com/vpm.json
+https://vpm.nordicwind.app/index.json
 https://vpm.paltee.dev/index.json
 https://vpm.pimaker.at/index.json
 https://vpm.pipipigiken.jp/vpm.json
@@ -460,6 +493,7 @@ https://vpm.yucp.club/index.json
 https://vpm.yukineko.dev/index.json
 https://vr-voyage.github.io/vpm-repository/index.json
 https://vrc-lpos.github.io/SleepMusicPlayer-VPM/index.json
+https://vrc-lpos.github.io/VRCFeedVideoPlayer-VPM/index.json
 https://vrc-staples.github.io/vpm-packages/index.json
 https://vrc-staples.github.io/VRCUnityDevTools/index.json
 https://vrceve.github.io/vrceve-asset/index.json
@@ -471,6 +505,7 @@ https://vrclearn.github.io/Gesture-Manager-Pro/index.json
 https://vrclearn.github.io/HierarchyDecorator/index.json
 https://vrclearn.github.io/MCP-For-Unity-Launcher/index.json
 https://vrclearn.github.io/UnityDecorator/index.json
+https://vrcoffmel-stack.github.io/offmel-hat-fit/index.json
 https://vrctxl.github.io/VPM/index.json
 https://vrsuya.com/vpm/vpm.json
 https://vrvlog.fun/exporter/index.json
@@ -486,6 +521,7 @@ https://www.negura-karasu.net/vpm/
 https://xNanochip.github.io/VPM-Package-Listing/index.json
 https://xtlcdn.github.io/vpm/index.json
 https://xxashkaxx.github.io/InkLink/index.json
+https://y0f.github.io/asoyon/index.json
 https://yaito3014.github.io/vpm-listing/index.json
 https://yakigura.github.io/vpm-qvinfox/index.json
 https://yakigura.github.io/vpm-qvpalette/index.json
@@ -495,6 +531,7 @@ https://yoridrill.github.io/vpm-repos/vpm.json
 https://you5248.github.io/vpm-listing/index.json
 https://yueby.github.io/vpm-listing/index.json
 https://yukkuri-aoba.github.io/Iroca/index.json
+https://yushimatenjin.github.io/vpm/index.json
 https://z-chang0.github.io/acstalock-vpm/index.json
 https://z3y.github.io/vpm-package-listing/index.json
 https://zenithval.github.io/vpm/index.json
