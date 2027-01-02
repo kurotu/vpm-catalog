@@ -5,7 +5,6 @@ https://AFriendlyPug.github.io/vrchat-packages/index.json
 https://aiczk.com/vpm/index.json
 https://akanecoo.github.io/AvatarBuildObfuscator/index.json
 https://akiiray.github.io/vpm-repository/index.json
-https://aklva.github.io/vpm/index.json
 https://alakipaca.github.io/vpm/index.json
 https://alanbacker.github.io/vpm/index.json
 https://almighty.you/vpm/index.json
